@@ -52,7 +52,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install toolchain
-        uses: jdx/mise-action@fc42bcc7ddbf51124c30f95a877a0c5168a3bfde
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd
         with:
           cache: false
 
@@ -141,7 +141,7 @@ jobs:
           persist-credentials: false
 
       - name: Install toolchain
-        uses: jdx/mise-action@fc42bcc7ddbf51124c30f95a877a0c5168a3bfde
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd
         with:
           cache: false
 
@@ -254,7 +254,7 @@ jobs:
           persist-credentials: false
 
       - name: Install toolchain
-        uses: jdx/mise-action@fc42bcc7ddbf51124c30f95a877a0c5168a3bfde
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd
         with:
           cache: false
 
